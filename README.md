@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**the-keen-raven777/the-keen-raven777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **the-keen-raven777**, a tech lead.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🚀 Performance matters
+- 🌱 Always learning new things
+- 🛠️ Build small, ship often
+- 🐛 Bug hunter by night
+- 🔭 Currently working on personal side projects
+
+## Tech
+
+`Redis` `Neovim` `Django` `C#` `Axum`
+
+---
+
+_Git rebase fan._
